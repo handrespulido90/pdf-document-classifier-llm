@@ -1,0 +1,12 @@
+# Entorno virtual
+.venv/
+
+# Configuración sensible
+.env
+
+# Outputs generados
+outputs/
+
+# Cache Python
+__pycache__/
+*.pyc
